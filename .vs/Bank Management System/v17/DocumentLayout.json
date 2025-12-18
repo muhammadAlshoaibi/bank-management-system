@@ -1,0 +1,714 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_addclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_addclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_add_update_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_add_update_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|c:\\users\\lenovo\\documents\\visual studio 2022\\bank management system\\pl\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transactionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transactionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transactionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transactionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\bll\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:bll\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\accountda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\accountda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\clientda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\clientda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\userda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\userda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\bll\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:bll\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_addclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_addclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\bll\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:bll\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_add_update_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_add_update_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_withdraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\bll\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:bll\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\transactionda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\transactionda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_deposit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\transferda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\transferda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\bll\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:bll\\transfer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_addaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\data access layer\\data_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:data access layer\\data_access.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_deposit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_deposit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\pl\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:pl\\frm_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\DAL\\DAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\DAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40CE54DA-3DBB-4C5B-A4CD-2A565160C7BE}|Bank Management System.csproj|solutionrelative:properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frm_login.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_login.cs",
+              "RelativeDocumentMoniker": "PL\\frm_login.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_login.cs",
+              "RelativeToolTip": "PL\\frm_login.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:36:34.285Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frm_user.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_user.cs",
+              "RelativeDocumentMoniker": "PL\\frm_user.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_user.cs [Design]",
+              "RelativeToolTip": "PL\\frm_user.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T22:33:47.803Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_main.cs",
+              "RelativeDocumentMoniker": "PL\\frm_main.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_main.cs [Design]",
+              "RelativeToolTip": "PL\\frm_main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T17:42:06.168Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_transaction.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transaction.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transaction.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transaction.cs [Design]",
+              "RelativeToolTip": "PL\\frm_transaction.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:20:43.534Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_client.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_client.cs",
+              "RelativeDocumentMoniker": "PL\\frm_client.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_client.cs [Design]",
+              "RelativeToolTip": "PL\\frm_client.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:58:14.155Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_addclient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addclient.cs",
+              "RelativeDocumentMoniker": "PL\\frm_addclient.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addclient.cs [Design]",
+              "RelativeToolTip": "PL\\frm_addclient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T22:28:53.804Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_addaccount.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addaccount.cs",
+              "RelativeDocumentMoniker": "PL\\frm_addaccount.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addaccount.cs [Design]",
+              "RelativeToolTip": "PL\\frm_addaccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T21:43:59.772Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_add_update_user.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_add_update_user.cs",
+              "RelativeDocumentMoniker": "PL\\frm_add_update_user.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_add_update_user.cs [Design]",
+              "RelativeToolTip": "PL\\frm_add_update_user.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:41:25.055Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frm_account.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_account.cs",
+              "RelativeDocumentMoniker": "PL\\frm_account.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_account.cs [Design]",
+              "RelativeToolTip": "PL\\frm_account.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T21:36:11.355Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_main.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_main.cs",
+              "RelativeDocumentMoniker": "PL\\frm_main.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_main.cs",
+              "RelativeToolTip": "PL\\frm_main.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAUwFkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:24:58.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_deposit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.cs",
+              "RelativeDocumentMoniker": "PL\\frm_deposit.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.cs [Design]",
+              "RelativeToolTip": "PL\\frm_deposit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:26:11.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frm_transactionList.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transactionList.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transactionList.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transactionList.cs",
+              "RelativeToolTip": "PL\\frm_transactionList.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAEwBsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:38:21.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frm_transactionList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transactionList.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transactionList.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transactionList.cs [Design]",
+              "RelativeToolTip": "PL\\frm_transactionList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:01:05.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_account.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_account.cs",
+              "RelativeDocumentMoniker": "PL\\frm_account.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_account.cs",
+              "RelativeToolTip": "PL\\frm_account.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAIgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:01:11.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "account.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\account.cs",
+              "RelativeDocumentMoniker": "BLL\\account.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\account.cs",
+              "RelativeToolTip": "BLL\\account.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAvwHwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:27:43.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "accountDA.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\accountDA.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\accountDA.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\accountDA.cs",
+              "RelativeToolTip": "Data Access Layer\\accountDA.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAKUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:10:58.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "userDA.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\userDA.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\userDA.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\userDA.cs",
+              "RelativeToolTip": "Data Access Layer\\userDA.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T19:27:10.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clientDA.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\clientDA.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\clientDA.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\clientDA.cs",
+              "RelativeToolTip": "Data Access Layer\\clientDA.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAANgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:19:37.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frm_client.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_client.cs",
+              "RelativeDocumentMoniker": "PL\\frm_client.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_client.cs",
+              "RelativeToolTip": "PL\\frm_client.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:03:48.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "client.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\client.cs",
+              "RelativeDocumentMoniker": "BLL\\client.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\client.cs",
+              "RelativeToolTip": "BLL\\client.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:15:09.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frm_addclient.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addclient.cs",
+              "RelativeDocumentMoniker": "PL\\frm_addclient.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addclient.cs",
+              "RelativeToolTip": "PL\\frm_addclient.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T20:48:46.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "user.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\user.cs",
+              "RelativeDocumentMoniker": "BLL\\user.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\user.cs",
+              "RelativeToolTip": "BLL\\user.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAI4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:04:13.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T20:44:57.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frm_transfer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transfer.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transfer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transfer.cs [Design]",
+              "RelativeToolTip": "PL\\frm_transfer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:47:00.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frm_login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_login.cs",
+              "RelativeDocumentMoniker": "PL\\frm_login.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_login.cs [Design]",
+              "RelativeToolTip": "PL\\frm_login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T20:50:08.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frm_withdraw.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_withdraw.cs",
+              "RelativeDocumentMoniker": "PL\\frm_withdraw.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_withdraw.cs [Design]",
+              "RelativeToolTip": "PL\\frm_withdraw.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T01:02:28.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frm_add_update_user.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_add_update_user.cs",
+              "RelativeDocumentMoniker": "PL\\frm_add_update_user.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_add_update_user.cs",
+              "RelativeToolTip": "PL\\frm_add_update_user.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAIAxwOQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:48:16.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frm_user.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_user.cs",
+              "RelativeDocumentMoniker": "PL\\frm_user.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_user.cs",
+              "RelativeToolTip": "PL\\frm_user.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:36:16.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frm_transaction.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transaction.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transaction.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transaction.cs",
+              "RelativeToolTip": "PL\\frm_transaction.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:27:16.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frm_withdraw.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_withdraw.cs",
+              "RelativeDocumentMoniker": "PL\\frm_withdraw.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_withdraw.cs",
+              "RelativeToolTip": "PL\\frm_withdraw.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAvwHIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T01:11:36.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frm_transfer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transfer.cs",
+              "RelativeDocumentMoniker": "PL\\frm_transfer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_transfer.cs",
+              "RelativeToolTip": "PL\\frm_transfer.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAjwNcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:07:40.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "transaction.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\transaction.cs",
+              "RelativeDocumentMoniker": "BLL\\transaction.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\transaction.cs",
+              "RelativeToolTip": "BLL\\transaction.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:45:34.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "transactionDA.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\transactionDA.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\transactionDA.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\transactionDA.cs",
+              "RelativeToolTip": "Data Access Layer\\transactionDA.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAAALsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:05:44.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "frm_deposit.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.cs",
+              "RelativeDocumentMoniker": "PL\\frm_deposit.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.cs",
+              "RelativeToolTip": "PL\\frm_deposit.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:56:28.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "transferDA.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\transferDA.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\transferDA.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\transferDA.cs",
+              "RelativeToolTip": "Data Access Layer\\transferDA.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAFwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:59:19.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "transfer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\transfer.cs",
+              "RelativeDocumentMoniker": "BLL\\transfer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\BLL\\transfer.cs",
+              "RelativeToolTip": "BLL\\transfer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:00:20.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frm_addaccount.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addaccount.cs",
+              "RelativeDocumentMoniker": "PL\\frm_addaccount.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_addaccount.cs",
+              "RelativeToolTip": "PL\\frm_addaccount.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAFcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:23:31.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Data_access.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\Data_access.cs",
+              "RelativeDocumentMoniker": "Data Access Layer\\Data_access.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Data Access Layer\\Data_access.cs",
+              "RelativeToolTip": "Data Access Layer\\Data_access.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAHAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T19:42:49.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frm_dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_dashboard.cs",
+              "RelativeDocumentMoniker": "PL\\frm_dashboard.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_dashboard.cs [Design]",
+              "RelativeToolTip": "PL\\frm_dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T21:42:48.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "frm_deposit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.Designer.cs",
+              "RelativeDocumentMoniker": "PL\\frm_deposit.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_deposit.Designer.cs",
+              "RelativeToolTip": "PL\\frm_deposit.Designer.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAG8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:58:33.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "frm_dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_dashboard.cs",
+              "RelativeDocumentMoniker": "PL\\frm_dashboard.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\PL\\frm_dashboard.cs",
+              "RelativeToolTip": "PL\\frm_dashboard.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAIAwwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T21:48:16.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DAL.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\DAL\\DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\DAL\\DAL.cs",
+              "RelativeToolTip": "DAL\\DAL.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:05:51.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\LENOVO\\Documents\\Visual Studio 2022\\Bank Management System\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAIwHoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-08T20:45:22.531Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

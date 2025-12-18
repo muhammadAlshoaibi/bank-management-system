@@ -1,0 +1,24 @@
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\bin\Debug\Bank Management System.exe.config
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\bin\Debug\Bank Management System.exe
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\bin\Debug\Bank Management System.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_login.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.exe
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.pdb
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank Management System.exe.config
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_account.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_dashboard.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_addaccount.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_main.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_client.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_addclient.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_user.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_add_update_user.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_deposit.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_transaction.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_transfer.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.PL.frm_withdraw.resources
+C:\Users\LENOVO\Documents\Visual Studio 2022\Bank Management System\obj\Debug\Bank_Management_System.Data_Access_Layer.frm_transactionList.resources
